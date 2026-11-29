@@ -1,73 +1,15 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import Link from "next/link";
 import ProductCard from "./ProductCard";
 import { useGeneral } from "@/context/GeneralContext";
 import Loading from "@/components/common/Loading";
-import { ProductItem } from "@/services/productService";
-
-export type CollectionType = "top-selling" | "pagdi" | "kundan" | "custom";
-
-export interface ProductCollectionProps {
-  /** Pre-configured collection preset type */
-  type?: CollectionType;
-  /** Section heading title */
-  title?: string;
-  /** Category name or id to filter from all products */
-  category?: string;
-  /** Explicit custom product list */
-  products?: ProductItem[];
-  /** Unified URL for both the header "View All" link and bottom CTA button */
-  href?: string;
-  /** Text for the top-right header link */
-  viewAllText?: string;
-  /** Text for the bottom CTA button */
-  buttonText?: string;
-  /** Custom loading message */
-  loadingMessage?: string;
-  /** HTML section id attribute */
-  id?: string;
-  /** Max number of items to display (default: 4) */
-  limit?: number;
-  /** Additional custom class names for the section */
-  className?: string;
-}
-
-const PRESETS: Record<
-  string,
-  {
-    title: string;
-    href: string;
-    viewAllText: string;
-    buttonText: string;
-    loadingMessage: string;
-    id?: string;
-  }
-> = {
-  "top-selling": {
-    title: "Our Top Selling Items",
-    href: "/shop",
-    viewAllText: "View All \u2192",
-    buttonText: "See More Products",
-    loadingMessage: "Loading Top Selling Items...",
-  },
-  pagdi: {
-    title: "Our Pagdi Collection",
-    href: "/shop?category=Pagdi",
-    viewAllText: "View All Pagdi \u2192",
-    buttonText: "Explore All Pagdi",
-    loadingMessage: "Loading Sacred Pagdi Collection...",
-    id: "categories",
-  },
-  kundan: {
-    title: "Our Kundan Collection",
-    href: "/shop?category=Kundan%20Shringar",
-    viewAllText: "View All Kundan \u2192",
-    buttonText: "Explore All Kundan Shringar",
-    loadingMessage: "Loading Kundan Shringar Collection...",
-  },
-};
+import {
+  ProductCollectionPreset,
+  ProductCollectionProps,
+} from "@/types/product";
+import { PRODUCT_COLLECTION_PRESETS } from "@/config/collections";
 
 export default function ProductCollection({
   type = "custom",
@@ -84,7 +26,8 @@ export default function ProductCollection({
 }: ProductCollectionProps) {
   const { getCollectionProducts, isLoadingProducts: isLoading } = useGeneral();
 
-  const preset = PRESETS[type] || {};
+  const preset: Partial<ProductCollectionPreset> =
+    PRODUCT_COLLECTION_PRESETS[type] || {};
   const targetCategory =
     category || (type !== "top-selling" && type !== "custom" ? type : undefined);
 

@@ -1,8 +1,9 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState } from "react";
 import DataTable from "@/components/admin/common/DataTable";
-import { ClientItem, getUsers } from "@/services/userService";
+import { getUsers } from "@/services/userService";
+import { ClientItem } from "@/types/client";
 import { useAuth } from "@/context/AuthContext";
 import Loading from "@/components/common/Loading";
 

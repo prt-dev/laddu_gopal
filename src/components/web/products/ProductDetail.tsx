@@ -1,8 +1,9 @@
-﻿"use client";
+"use client";
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { getProductById, ProductItem } from "@/services/productService";
+import { getProductById } from "@/services/productService";
+import { ProductItem } from "@/types/product";
 import AddToCartButton from "@/components/web/products/AddToCartButton";
 import Spinner from "@/components/web/common/Spinner";
 import Loading from "@/components/common/Loading";

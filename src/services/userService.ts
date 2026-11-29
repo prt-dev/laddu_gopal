@@ -1,17 +1,9 @@
-import { BASE_URL, User } from "@/services/authService";
+import { BASE_URL } from "@/services/authService";
+import { User } from "@/types/auth";
 import {
     GetUsersParams,
     UserSavePayload,
-    FetchedUserDetails,
 } from "@/types/user";
-import { ClientItem } from "@/types/client";
-
-export type {
-    GetUsersParams,
-    ClientItem,
-    UserSavePayload,
-    FetchedUserDetails,
-};
 
 export async function getUsers({
     page = 1,

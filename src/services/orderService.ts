@@ -7,14 +7,6 @@ import {
   OrdersResponse,
 } from "@/types/order";
 
-export {
-  type OrderItem,
-  type CreateOrderPayload,
-  type UpdateOrderPayload,
-  type GetOrdersParams,
-  type OrdersResponse,
-};
-
 /**
  * 1. Get All Orders
  * Matches Postman: GET {{host}}/api/v1/orders/all?page=1&limit=10&search=&status=&user_id=

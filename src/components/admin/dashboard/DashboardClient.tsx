@@ -2,7 +2,7 @@
 
 import Dashcards from "@/components/admin/dashboard/Dashcards";
 import ChartCard from "@/components/admin/dashboard/ChartCard";
-import { ClientItem } from "@/services/userService";
+import { ClientItem } from "@/types/client";
 import UserList from "@/components/admin/users/UserList";
 
 const initialClients: ClientItem[] = [

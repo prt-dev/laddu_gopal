@@ -1,22 +1,4 @@
-export interface ProductItem {
-  id: number;
-  name: string;
-  description: string;
-  price: number;
-  sku: string;
-  stock_quantity: number;
-  category_id: number;
-  image_url: string;
-  status: number;
-
-  // Optional frontend helper fields for UI compatibility
-  img?: string;
-  category?: string;
-  desc?: string;
-  oldPrice?: string;
-  sizes?: string[];
-  specs?: { label: string; value: string }[];
-}
+import { ProductItem } from "@/types/product";
 
 export const allProducts: ProductItem[] = [
   {

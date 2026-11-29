@@ -7,14 +7,6 @@ import {
   PaymentsResponse,
 } from "@/types/payment";
 
-export type {
-  PaymentItem,
-  CreatePaymentPayload,
-  RazorpayVerifyPayload,
-  GetPaymentsParams,
-  PaymentsResponse,
-};
-
 /**
  * 1. Get All Payments
  * Matches Postman: GET {{host}}/api/v1/payments/all?page=1&limit=10&search=&status=&order_id=

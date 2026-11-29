@@ -1,8 +1,8 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import Link from "next/link";
-import { CategoryItem } from "@/services/categoryService";
+import { CategoryItem } from "@/types/category";
 import { getFullImageUrl } from "@/utils/utils";
 
 interface CategoryTableProps {

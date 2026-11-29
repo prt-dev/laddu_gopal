@@ -1,6 +1,6 @@
-﻿import React from "react";
+import React from "react";
 import Link from "next/link";
-import { ProductItem } from "@/services/productService";
+import { ProductItem } from "@/types/product";
 import { getFullImageUrl } from "@/utils/utils";
 
 interface ProductTableProps {

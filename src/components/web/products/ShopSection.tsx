@@ -5,7 +5,6 @@ import { useSearchParams } from "next/navigation";
 import ShopSidebar from "./ShopSidebar";
 import ShopProducts from "./ShopProducts";
 import { CategoryItem } from "./ShopSidebarCategories";
-import { ProductItem } from "@/services/productService";
 import { useGeneral } from "@/context/GeneralContext";
 import Spinner from "@/components/web/common/Spinner";
 import Loading from "@/components/common/Loading";

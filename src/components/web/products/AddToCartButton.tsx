@@ -1,9 +1,8 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
 import { useCart } from "@/context/CartContext";
-import { ProductItem as ApiProductItem } from "@/services/productService";
-import { ProductItem as StaticProductItem } from "@/data/products";
+import { ProductItem } from "@/types/product";
 import { addLocalCartItem } from "@/services/cartService";
 
 export interface AddToCartButtonProps {
@@ -11,7 +10,7 @@ export interface AddToCartButtonProps {
   variant?: string; // variant is size of product (e.g., "Size 4", "Size 0")
   price: number | string;
   quantity?: number;
-  product?: ApiProductItem | StaticProductItem;
+  product?: ProductItem;
   className?: string;
   children?: React.ReactNode;
   showIcon?: boolean;

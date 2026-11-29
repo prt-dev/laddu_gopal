@@ -1,8 +1,6 @@
 import { BASE_URL } from "@/services/authService";
 import { BlogItem, GetBlogsParams } from "@/types/blog";
 
-export type { BlogItem, GetBlogsParams };
-
 export async function getBlogs(
   { page = 1, limit = 10, search = "", client_id, author_id, status }: GetBlogsParams = {},
   token: string

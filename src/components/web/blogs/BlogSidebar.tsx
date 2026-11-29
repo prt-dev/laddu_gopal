@@ -1,6 +1,6 @@
-﻿import React from "react";
+import React from "react";
 import Link from "next/link";
-import { BlogItem } from "@/services/blogService";
+import { BlogItem } from "@/types/blog";
 
 interface BlogSidebarProps {
   recentBlogs?: BlogItem[];

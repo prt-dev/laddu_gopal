@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
-import { BlogItem, getBlogs } from "@/services/blogService";
+import { getBlogs } from "@/services/blogService";
+import { BlogItem } from "@/types/blog";
 import { getFullImageUrl } from "@/utils/utils";
 import Loading from "@/components/common/Loading";
 

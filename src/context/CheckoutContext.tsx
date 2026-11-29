@@ -15,19 +15,16 @@ import {
   BillingFormData,
   CheckoutContextType,
 } from "@/types/checkout";
+import { UserSavePayload } from "@/types/user";
+import { User } from "@/types/auth";
 import {
-  fetchUserDetailsByPhoneOrEmail,
   saveUserApi,
-  FetchedUserDetails,
-  UserSavePayload,
   DEVOTEE_BILLING_STORAGE_KEY,
 } from "@/services/userService";
 import { extractUserDetails } from "@/utils";
-import { User } from "@/types";
 
 export { DEVOTEE_BILLING_STORAGE_KEY };
 export const DEVOTEE_BILLING_SAVED_STATUS_KEY = "devotee_billing_saved_status";
-export type { BillingFormData, CheckoutContextType };
 
 const CheckoutContext = createContext<CheckoutContextType | undefined>(undefined);
 

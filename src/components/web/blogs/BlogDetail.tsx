@@ -1,8 +1,8 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
-import { BlogItem } from "@/services/blogService";
-import { ClientItem } from "@/services/clientService";
+import { BlogItem } from "@/types/blog";
+import { ClientItem } from "@/types/client";
 
 interface BlogDetailProps {
   blog: BlogItem;

@@ -6,12 +6,6 @@ import {
   GetCategoriesResponse,
 } from "@/types/category";
 
-export {
-  type CategoryItem,
-  type GetCategoriesParams,
-  type GetCategoriesResponse,
-};
-
 function getStoredToken(): string | undefined {
   if (typeof window === "undefined") return undefined;
   return (

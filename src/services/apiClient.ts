@@ -1,7 +1,7 @@
 import { BASE_URL, BACKEND_URL } from "@/services/authService";
 import { HttpMethod, ApiOptions } from "@/types/api";
 
-export { BASE_URL, BACKEND_URL, type HttpMethod, type ApiOptions };
+export { BASE_URL, BACKEND_URL };
 
 /**
  * Get active auth token from localStorage in client-side runtime

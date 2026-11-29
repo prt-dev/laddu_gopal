@@ -9,19 +9,19 @@ import React, {
   ReactNode,
 } from "react";
 import { GeneralContextType } from "@/types/general";
-import { getProducts, ProductItem } from "@/services/productService";
-import { getCategories, CategoryItem } from "@/services/categoryService";
+import { ProductItem } from "@/types/product";
+import { CategoryItem } from "@/types/category";
+import { CartItem } from "@/types/cart";
+import { getProducts } from "@/services/productService";
+import { getCategories } from "@/services/categoryService";
 import { useCart } from "@/context/CartContext";
 import {
-  CartItem,
   addLocalCartItem,
   updateLocalCartItemQuantity,
   removeLocalCartItem,
   clearLocalCartItems,
   getLocalCartItems,
 } from "@/services/cartService";
-
-export type { GeneralContextType };
 
 const GeneralContext = createContext<GeneralContextType | undefined>(undefined);
 

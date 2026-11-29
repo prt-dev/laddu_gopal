@@ -1,8 +1,9 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState } from "react";
 import ProductTable from "@/components/admin/products/ProductTable";
-import { ProductItem, getProducts } from "@/services/productService";
+import { getProducts } from "@/services/productService";
+import { ProductItem } from "@/types/product";
 import { useAuth } from "@/context/AuthContext";
 import Loading from "@/components/common/Loading";
 

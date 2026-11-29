@@ -1,9 +1,11 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState } from "react";
 import BlogTable from "@/components/admin/blogs/BlogTable";
-import { BlogItem, getBlogs, deleteBlogApi } from "@/services/blogService";
-import { ClientItem, getClients } from "@/services/clientService";
+import { getBlogs, deleteBlogApi } from "@/services/blogService";
+import { getClients } from "@/services/clientService";
+import { BlogItem } from "@/types/blog";
+import { ClientItem } from "@/types/client";
 import { useAuth } from "@/context/AuthContext";
 import Loading from "@/components/common/Loading";
 

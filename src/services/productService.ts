@@ -6,12 +6,6 @@ import {
   GetProductsResponse,
 } from "@/types/product";
 
-export {
-  type ProductItem,
-  type GetProductsParams,
-  type GetProductsResponse,
-};
-
 function getStoredToken(): string | undefined {
   if (typeof window === "undefined") return undefined;
   return (

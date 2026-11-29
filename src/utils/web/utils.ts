@@ -1,6 +1,6 @@
-﻿import { BACKEND_URL } from "@/services/authService";
+import { BACKEND_URL } from "@/services/authService";
 import { initialEmptyForm } from "@/context/CheckoutContext";
-import { BillingFormData } from "@/types";
+import { BillingFormData } from "@/types/checkout";
 
 export function isValidEmail(email: string): boolean {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);

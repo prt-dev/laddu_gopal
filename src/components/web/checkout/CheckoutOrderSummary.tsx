@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
@@ -7,14 +7,15 @@ import { useWebAuth } from "@/context/WebAuthContext";
 import {
   useCheckout,
 } from "@/context/CheckoutContext";
-import { createOrderApi, createRazorpayOrderApi, OrderItem } from "@/services/orderService";
+import { createOrderApi, createRazorpayOrderApi } from "@/services/orderService";
 import {
   createPaymentApi,
   verifyRazorpayPaymentApi,
 } from "@/services/paymentService";
 import Loading from "@/components/common/Loading";
 import { updateCartStatusApi, CART_STATUS, parseItemPrice, clearLocalCartItems } from "@/services/cartService";
-import { User } from "@/types";
+import { OrderItem } from "@/types/order";
+import { User } from "@/types/auth";
 
 const cleanupRazorpayDOM = () => {
   if (typeof document === "undefined") return;

@@ -27,9 +27,9 @@ export default function WebLayout({
 }) {
   return (
     <WebAuthProvider>
-      <CartProvider>
-        <GeneralProvider>
-          <WebProtectedRoute>
+      <WebProtectedRoute>
+        <CartProvider>
+          <GeneralProvider>
             {/* FontAwesome and Bootstrap Icons */}
             <link
               rel="stylesheet"
@@ -41,9 +41,9 @@ export default function WebLayout({
             />
 
             <WebLayoutClient>{children}</WebLayoutClient>
-          </WebProtectedRoute>
-        </GeneralProvider>
-      </CartProvider>
+          </GeneralProvider>
+        </CartProvider>
+      </WebProtectedRoute>
     </WebAuthProvider>
   );
 }

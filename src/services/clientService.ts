@@ -1,8 +1,6 @@
 import { BASE_URL } from "@/services/authService";
 import { ClientItem, GetClientsParams } from "@/types/client";
 
-export type { ClientItem, GetClientsParams };
-
 export async function getClients(
   { page = 1, limit = 10, search = "", status }: GetClientsParams = {},
   token: string

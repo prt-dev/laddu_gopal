@@ -1,13 +1,13 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState } from "react";
 import CategoryTable from "@/components/admin/categories/CategoryTable";
 import {
-  CategoryItem,
   getCategories,
   deleteCategoryApi,
   updateCategoryApi,
 } from "@/services/categoryService";
+import { CategoryItem } from "@/types/category";
 import { useAuth } from "@/context/AuthContext";
 import Loading from "@/components/common/Loading";
 

@@ -14,14 +14,10 @@ import {
   User,
   LoginCredentials,
   RegisterData,
-  WebUser,
-  loginUser,
   WebAuthContextType,
 } from "@/types/auth";
 import { loginApi, registerApi } from "@/services/authService";
 import { getUserProfileApi } from "@/services/userService";
-
-export type { WebUser, loginUser, WebAuthContextType };
 
 const STORAGE_KEYS = {
   USER: "web_customer_user",

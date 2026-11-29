@@ -1,6 +1,6 @@
-﻿import React from "react";
+import React from "react";
 import Link from "next/link";
-import { ClientItem } from "@/services/clientService";
+import { ClientItem } from "@/types/client";
 import { getFullImageUrl } from "@/utils/utils";
 
 interface ClientTableProps {

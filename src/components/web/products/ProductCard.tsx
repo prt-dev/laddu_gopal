@@ -1,11 +1,9 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ProductItem } from "@/services/productService";
+import { ProductItem } from "@/types/product";
 import AddToCartButton from "@/components/web/products/AddToCartButton";
-
-export type { ProductItem };
 
 interface ProductCardProps {
   product: ProductItem;

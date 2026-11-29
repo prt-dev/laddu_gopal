@@ -9,20 +9,11 @@ export const BASE_URL =
   `${BACKEND_URL}/api/v1`;
 
 import {
-  Role,
   User,
   LoginCredentials,
   RegisterData,
   AuthTokenResponse,
 } from "@/types/auth";
-
-export {
-  type Role,
-  type User,
-  type LoginCredentials,
-  type RegisterData,
-  type AuthTokenResponse,
-};
 
 /**
  * Send login request to the backend

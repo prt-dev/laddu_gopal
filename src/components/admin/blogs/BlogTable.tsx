@@ -1,7 +1,7 @@
-﻿import React from "react";
+import React from "react";
 import Link from "next/link";
-import { BlogItem } from "@/services/blogService";
-import { ClientItem } from "@/services/clientService";
+import { BlogItem } from "@/types/blog";
+import { ClientItem } from "@/types/client";
 import { getFullImageUrl } from "@/utils/utils";
 
 interface BlogTableProps {

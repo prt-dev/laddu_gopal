@@ -1,9 +1,11 @@
-﻿"use client";
+"use client";
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { BlogItem, getBlogById, getBlogBySlug } from "@/services/blogService";
-import { ClientItem, getClientById } from "@/services/clientService";
+import { getBlogById, getBlogBySlug } from "@/services/blogService";
+import { getClientById } from "@/services/clientService";
+import { BlogItem } from "@/types/blog";
+import { ClientItem } from "@/types/client";
 import { useAuth } from "@/context/AuthContext";
 import { getFullImageUrl } from "@/utils/utils";
 import Loading from "@/components/common/Loading";

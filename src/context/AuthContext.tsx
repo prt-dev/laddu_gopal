@@ -18,8 +18,6 @@ import {
 import { loginApi } from "@/services/authService";
 import { getUserProfileApi } from "@/services/userService";
 
-export type { User, Role, LoginCredentials, AuthContextType };
-
 const STORAGE_KEYS = {
     USER: "saas_auth_user",
     TOKEN: "saas_auth_token",

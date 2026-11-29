@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState, useRef } from "react";
 import Link from "next/link";
@@ -9,8 +9,8 @@ import {
   updateCategoryApi,
   getCategoryById,
   getCategories,
-  CategoryItem,
 } from "@/services/categoryService";
+import { CategoryItem } from "@/types/category";
 import { getFullImageUrl, uploadRemoteFile } from "@/utils/utils";
 import Loading from "@/components/common/Loading";
 

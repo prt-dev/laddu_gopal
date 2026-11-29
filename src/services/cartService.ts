@@ -1,21 +1,10 @@
 import { BASE_URL, getApiHeaders } from "@/services/apiClient";
 import {
   CART_STATUS,
-  CartStatus,
   CartItem,
-  GetCartParams,
-  CartPayload,
-  CartContextType,
 } from "@/types/cart";
 
-export {
-  CART_STATUS,
-  type CartStatus,
-  type CartItem,
-  type GetCartParams,
-  type CartPayload,
-  type CartContextType,
-};
+export { CART_STATUS };
 
 export const CART_STORAGE_KEY = "web_customer_cart";
 

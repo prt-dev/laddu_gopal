@@ -8,9 +8,8 @@ import React, {
   ReactNode,
 } from "react";
 
+import { CartItem, CartContextType } from "@/types/cart";
 import {
-  CartItem,
-  CartContextType,
   getLocalCartItems,
   getCartItemsSubtotal,
   syncCartToServer,

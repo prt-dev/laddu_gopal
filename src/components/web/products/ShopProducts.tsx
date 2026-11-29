@@ -1,10 +1,8 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import ProductCard from "./ProductCard";
-import { ProductItem } from "@/services/productService";
-
-export type { ProductItem };
+import { ProductItem } from "@/types/product";
 
 interface ShopProductsProps {
   products?: ProductItem[];

@@ -1,10 +1,9 @@
-﻿"use client";
+"use client";
 
 import React, { useState, useMemo, useEffect } from "react";
 import { useWebAuth } from "@/context/WebAuthContext";
 import {
   useCheckout,
-  BillingFormData,
   DEVOTEE_BILLING_STORAGE_KEY,
 } from "@/context/CheckoutContext";
 import {
@@ -12,7 +11,6 @@ import {
   getCitiesForState,
 } from "@/data/indianStatesCities";
 
-export type { BillingFormData };
 export { DEVOTEE_BILLING_STORAGE_KEY };
 
 export default function BillingForm() {

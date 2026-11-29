@@ -1,9 +1,8 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
-import { CartItem, parseItemPrice } from "@/services/cartService";
-
-export type { CartItem as CartItemType };
+import { parseItemPrice } from "@/services/cartService";
+import { CartItem } from "@/types/cart";
 
 interface CartItemRowProps {
   item: CartItem;

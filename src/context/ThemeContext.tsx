@@ -4,8 +4,6 @@ import type React from "react";
 import { createContext, useContext, useEffect, useState } from "react";
 import { ThemeMode, ResolvedTheme, ThemeContextType } from "@/types/theme";
 
-export type { ThemeMode, ResolvedTheme, ThemeContextType };
-
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({

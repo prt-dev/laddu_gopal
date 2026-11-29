@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState, useRef } from "react";
 import Link from "next/link";
@@ -8,9 +8,10 @@ import {
   createBlogApi,
   updateBlogApi,
   getBlogById,
-  BlogItem,
 } from "@/services/blogService";
-import { getClients, ClientItem } from "@/services/clientService";
+import { getClients } from "@/services/clientService";
+import { BlogItem } from "@/types/blog";
+import { ClientItem } from "@/types/client";
 import { BASE_URL } from "@/services/authService";
 import { getFullImageUrl, uploadRemoteFile } from "@/utils/utils";
 import Loading from "@/components/common/Loading";

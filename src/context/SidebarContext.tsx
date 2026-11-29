@@ -4,8 +4,6 @@ import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useState } from "react";
 import { SidebarContextType } from "@/types/theme";
 
-export type { SidebarContextType };
-
 const SidebarContext = createContext<SidebarContextType | undefined>(undefined);
 
 export const useSidebar = () => {

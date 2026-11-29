@@ -1,4 +1,4 @@
-﻿import { ClientItem } from "@/services/userService";
+import { ClientItem } from "@/types/client";
 
 interface DataTableProps {
   data: ClientItem[];

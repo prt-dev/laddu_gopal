@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useEffect, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
@@ -6,8 +6,10 @@ import PageHeader from "@/components/web/layout/PageHeader";
 import BlogDetail from "@/components/web/blogs/BlogDetail";
 import BlogSidebar from "@/components/web/blogs/BlogSidebar";
 import RelatedBlogs from "@/components/web/blogs/RelatedBlogs";
-import { BlogItem, getBlogBySlug, getBlogById, getBlogs } from "@/services/blogService";
-import { ClientItem, getClientById } from "@/services/clientService";
+import { getBlogBySlug, getBlogById, getBlogs } from "@/services/blogService";
+import { getClientById } from "@/services/clientService";
+import { BlogItem } from "@/types/blog";
+import { ClientItem } from "@/types/client";
 import Loading from "@/components/common/Loading";
 
 const sampleBlog: BlogItem = {
